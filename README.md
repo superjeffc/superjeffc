@@ -1,19 +1,20 @@
 <h1 align="center">Hi there, I'm Jeff Chan!</h1>
 
 <p align="center">
-  <b>Lead Software Engineer</b> • <b>Virtualization, Automation, AI</b> • <b>5 Patent Filings</b>
+  <b>Lead Software Engineer</b> • <b>Cloud, Virtualization, Automation & AI</b> • <b>5 Patent Filings</b>
 </p>
 
 ---
 
 ### About Me
 
-I am a **Lead Software Engineer** in New York with 10 years of experience specializing in hypervisor-level virtualization, low-level system optimization, memory dump diagnostics, and AI & Automation pipelines.
+I am a **Lead Software Engineer** in New York with 10 years of experience spanning cloud infrastructure, observability, hypervisor-level virtualization, low-level system optimization, memory dump diagnostics, and AI & Automation pipelines.
 
+- **Cloud & Observability Engineer** working across **AWS**, **JFrog Artifactory**, and observability platforms including **Observe** and **New Relic**.
+- **AI & Automation Innovator** designing GenAI, RAG, and Model Context Protocol (MCP) automated crash triage and test execution pipelines, alongside agentic coding workflows (**Claude Code**, **Google Antigravity**, **Gemini**).
 - **Global Subject Matter Expert (SME)** for enterprise Type-1 hypervisor hardware resource placement algorithms and memory dump diagnostic tooling.
 - **Inventor** with **5 patent filings** in multi-pool hardware resource modeling and virtualization algorithms.
-- **AI & Automation Innovator** designing GenAI, RAG, and Model Context Protocol (MCP) automated crash triage and test execution pipelines.
-- **Creator & Web Developer** building serverless web apps, games, and tools on my personal site **[superjeffc.com](https://superjeffc.com)** using **TypeScript**, **React / Expo**, **Cloudflare Workers**, and **Python**.
+- **Creator & Web Developer** building serverless web apps, games, and tools on my personal site **[superjeffc.com](https://superjeffc.com)** using **TypeScript**, **React / Expo**, **Cloudflare**, **Google Cloud**, and **Python**.
 - **B.S. in Computer Science** from Binghamton University.
 
 ---
@@ -57,15 +58,22 @@ I am a **Lead Software Engineer** in New York with 10 years of experience specia
 ![Performance Analysis](https://img.shields.io/badge/Performance_Analysis-000000?style=for-the-badge&logo=gdb&logoColor=white)
 
 #### AI, MCP & GenAI Automation
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claudecode&logoColor=white)
+![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![MCP](https://img.shields.io/badge/Model_Context_Protocol_(MCP)-8A2BE2?style=for-the-badge&logo=anthropic&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-00A67E?style=for-the-badge)
 ![GenAI](https://img.shields.io/badge/GenAI-10B981?style=for-the-badge&logo=openai&logoColor=white)
 ![NLP](https://img.shields.io/badge/NLP-059669?style=for-the-badge)
 ![Agentic Coding Assistants](https://img.shields.io/badge/Agentic_Coding_Assistants-6D28D9?style=for-the-badge)
 
-#### Cloud, Infrastructure & Full-Stack
+#### Cloud, Observability & Full-Stack
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Observe](https://img.shields.io/badge/Observe-4F46E5?style=for-the-badge)
+![New Relic](https://img.shields.io/badge/New_Relic-1D252C?style=for-the-badge&logo=newrelic&logoColor=1CE783)
+![JFrog Artifactory](https://img.shields.io/badge/JFrog_Artifactory-40BE46?style=for-the-badge&logo=jfrog&logoColor=white)
 ![Docker / Podman](https://img.shields.io/badge/Docker_/_Podman-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Jenkins CI/CD](https://img.shields.io/badge/Jenkins_CI/CD-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
