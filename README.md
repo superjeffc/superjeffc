@@ -1,16 +1,16 @@
 <h1 align="center">Hi there, I'm Jeff Chan!</h1>
 
 <p align="center">
-  <b>Lead Software Engineer @ IBM</b> • <b>Virtualization, Automation, AI</b> • <b>5 Patent Filings</b>
+  <b>Lead Software Engineer</b> • <b>Virtualization, Automation, AI</b> • <b>5 Patent Filings</b>
 </p>
 
 ---
 
 ### About Me
 
-I am a **Lead Software Engineer** at **IBM** in New York with 10 years of experience specializing in hypervisor-level virtualization, low-level system optimization, memory dump diagnostics, and AI & Automation pipelines.
+I am a **Lead Software Engineer** in New York with 10 years of experience specializing in hypervisor-level virtualization, low-level system optimization, memory dump diagnostics, and AI & Automation pipelines.
 
-- **Global Subject Matter Expert (SME)** for IBM Z PR/SM hypervisor hardware resource placement algorithms and memory dump diagnostic tooling.
+- **Global Subject Matter Expert (SME)** for enterprise Type-1 hypervisor hardware resource placement algorithms and memory dump diagnostic tooling.
 - **Inventor** with **5 patent filings** in multi-pool hardware resource modeling and virtualization algorithms.
 - **AI & Automation Innovator** designing GenAI, RAG, and Model Context Protocol (MCP) automated crash triage and test execution pipelines.
 - **Creator & Web Developer** building serverless web apps, games, and tools on my personal site **[superjeffc.com](https://superjeffc.com)** using **TypeScript**, **React / Expo**, **Cloudflare Workers**, and **Python**.
@@ -18,13 +18,13 @@ I am a **Lead Software Engineer** at **IBM** in New York with 10 years of experi
 
 ---
 
-### Career Highlights @ IBM
+### Career Highlights
 
 - **Memory Dump Pipeline**: Reclaimed **14,000+ engineering hours ($1.4M+ annual value)** by designing an event-driven incident memory dump processing pipeline using **Python, Podman, and Jenkins** (processing 1,200+ annual datasets).
 - **AI-assisted Memory Dump Triage**: Architected automated AI analysis on memory dump using **Python, RAG, and LLMs**, accelerating crash triage velocity for critical incidents.
 - **AI-assisted Test Execution**: Built an automated test execution framework using GenAI, NLP, MCP tools, and state machines to convert specifications into test suites. 
 - **Low-Level Systems Optimization**: Reduced field incidents by optimizing real-time capacity rebalancing algorithms using combinatorial search, greedy algorithms, and heuristics.
-- **Diagnostics Velocity**: Modernized core crash analysis utilities from REXX to Python and removed bottlenecks detected via performance profiling, boosting analytics query velocity **200x for 500+ systems developers**.
+- **Diagnostics Velocity**: Modernized core crash analysis utilities from legacy scripting to Python and removed bottlenecks detected via performance profiling, boosting analytics query velocity **200x for 500+ systems developers**.
 
 ---
 
@@ -32,7 +32,6 @@ I am a **Lead Software Engineer** at **IBM** in New York with 10 years of experi
 
 #### Languages & Core Technologies
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![PL/X](https://img.shields.io/badge/PL/X-052146?style=for-the-badge&logo=ibm&logoColor=white)
 ![Assembler](https://img.shields.io/badge/Assembler-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
@@ -40,7 +39,7 @@ I am a **Lead Software Engineer** at **IBM** in New York with 10 years of experi
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 #### Systems Architecture & Virtualization
-![IBM Z PR/SM Hypervisor](https://img.shields.io/badge/IBM_Z_PR/SM_Hypervisor-052146?style=for-the-badge&logo=ibm&logoColor=white)
+![Type-1 Hypervisor](https://img.shields.io/badge/Type--1_Hypervisor-0F172A?style=for-the-badge)
 ![Bare-Metal Virtualization](https://img.shields.io/badge/Bare--Metal_Virtualization-1E293B?style=for-the-badge)
 ![CPU & Memory Topology](https://img.shields.io/badge/CPU_%26_Memory_Topology-334155?style=for-the-badge)
 ![Memory Subsystems](https://img.shields.io/badge/Memory_Subsystems-0EA5E9?style=for-the-badge)
